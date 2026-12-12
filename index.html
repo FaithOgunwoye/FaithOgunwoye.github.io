@@ -69,7 +69,7 @@
       </p>
       <div class="hero-cta reveal">
         <a href="#lab" class="btn btn-primary">View my work</a>
-        <a href="assets/Faith_Ogunwoye_CV.pdf" class="btn btn-ghost" target="_blank" rel="noopener">Download CV</a>
+        <a href="assets/Faith_Ogunwoye_CV_Public.pdf" class="btn btn-ghost" target="_blank" rel="noopener">Download CV</a>
       </div>
       <ul class="hero-links reveal">
         <li><a href="https://scholar.google.com/citations?user=5BlzcCYAAAAJ&hl=en" target="_blank" rel="noopener">Google Scholar</a></li>
@@ -91,13 +91,13 @@
       <p>
         I'm a mechanical engineer turned robot learning researcher. After a First Class degree
         in Mechanical Engineering, I joined Prof. Dzmitry Tsetserukou's lab at Skoltech,
-        where collecting dual-arm demonstrations for HapticVLA led me to ask why a robot's
-        motion changes when commands arrive unevenly. I built the monocular branch of
-        CloudDiffusion and now work on controller replay, VR supervision and LiDAR perception.
+        where I collected dual-arm demonstrations for HapticVLA, built the monocular branch
+        of CloudDiffusion and developed most of the gas-source navigation simulation
+        for SmellDiffusion.
       </p>
       <ul class="highlights">
         <li><b>Awards</b><span>Skoltech Top Paper Award 2026, for HapticVLA · <a href="#awards">all awards &amp; scholarships</a></span></li>
-        <li><b>First author</b><span>JitterVLA, OlfactionAnything and CognitiveLiDAR, submitted to HRI 2027 LBR; SmellDiffusion, submitted to ICRA 2027</span></li>
+        <li><b>First author</b><span>SmellDiffusion, submitted to ICRA 2027</span></li>
         <li><b>Accepted</b><span>IEEE/RSJ IROS 2026 · IEEE SMC 2026</span></li>
         <li><b>Next</b><span>Open to PhD positions and research roles</span></li>
       </ul>
@@ -254,8 +254,6 @@
   <div class="news reveal">
     <h3 class="subsection-title">News</h3>
     <ul class="news-list">
-      <li><time datetime="2026-12">Dec 2026</time><span>Three first-author manuscripts, <em>JitterVLA</em>, <em>OlfactionAnything</em> and <em>CognitiveLiDAR</em>, submitted to HRI 2027 Late-Breaking Reports, alongside co-authored <em>AVERT</em> and <em>StrideCast</em>.</span></li>
-      <li><time datetime="2026-10">Oct 2026</time><span>The earlier <em>JitterVLA</em> preprint was posted on arXiv.</span></li>
       <li><time datetime="2026-09">Sep 2026</time><span><em>SmellDiffusion</em> (first author) and <em>HapticWAM</em> posted on arXiv; submitted to IEEE ICRA 2027.</span></li>
       <li><time datetime="2026-09">Sep 2026</time><span>Awarded the Skoltech Community Scholarship.</span></li>
       <li><time datetime="2026-07">Jul 2026</time><span><em>HapticVLA</em> received the Skoltech Top Paper Award.</span></li>
@@ -265,67 +263,6 @@
   </div>
   <h3 class="subsection-title pub-group-title reveal">Submitted manuscripts</h3>
   <div class="pub-list" aria-label="Submitted manuscripts">
-    <article class="pub pub-text reveal" id="jittervla">
-      <div class="pub-body">
-        <h3>JitterVLA: Replaying Human Reaches to Screen Robot Controllers Under Variable Delay</h3>
-        <p class="pub-authors"><strong>Faith Ogunwoye</strong> · First author</p>
-        <p class="pub-meta">Submitted to ACM/IEEE HRI 2027 Late-Breaking Reports · 2026</p>
-        <p>We examine how identical command streams produce different robot motion under variable delivery delays. I built the Python/ROS 2 paired-replay tooling and conducted exploratory UR3 experiments. The study reports modeled motion and hardware observations separately.</p>
-        <p class="pub-links"><a href="https://arxiv.org/abs/2610.13628" target="_blank" rel="noopener">Earlier public preprint ↗</a></p>
-        <details class="bib"><summary>Earlier preprint citation</summary><pre><button type="button" class="copy-bib">Copy</button><code>@misc{ogunwoye2026jittervla,
-  title         = {JitterVLA: A Replay Benchmark for Motion Quality in VLA-Driven Human-Robot Manipulation},
-  author        = {Ogunwoye, Faith and Seyidov, Didar and Gubernatorov, Konstantin and Tsetserukou, Dzmitry},
-  year          = {2026},
-  eprint        = {2610.13628},
-  archivePrefix = {arXiv},
-  url           = {https://arxiv.org/abs/2610.13628}
-}</code></pre></details>
-      </div>
-    </article>
-
-    <article class="pub pub-text reveal" id="olfactionanything">
-      <div class="pub-body">
-        <h3>OlfactionAnything: Evidence-Linked VR Interfaces for Supervisory Gas-Leak Localization</h3>
-        <p class="pub-authors"><strong>Faith Ogunwoye</strong> · First author</p>
-        <p class="pub-meta">Submitted to ACM/IEEE HRI 2027 Late-Breaking Reports · 2026</p>
-        <p>We study how people choose measurements and interpret competing gas-source hypotheses during robot supervision. I developed the Meta Quest 2 and desktop interfaces around a Go1 digital twin and simulated gas fields. The work includes two user studies and a separate physical Go1 waypoint-execution check.</p>
-
-
-      </div>
-    </article>
-
-    <article class="pub pub-text reveal" id="cognitivelidar">
-      <div class="pub-body">
-        <h3>CognitiveLiDAR: Near-Person LiDAR Perception and Embedded Latency in Snowfall</h3>
-        <p class="pub-authors"><strong>Faith Ogunwoye</strong> · First author</p>
-        <p class="pub-meta">Submitted to ACM/IEEE HRI 2027 Late-Breaking Reports · 2026</p>
-        <p>We examine why keeping a person's LiDAR points after snow removal does not necessarily preserve their semantic labels. My contribution combines point-identity diagnostics with latency and energy profiling on an RTX 5090 and Jetson Orin NX.</p>
-
-
-      </div>
-    </article>
-
-    <article class="pub pub-text reveal" id="avert">
-      <div class="pub-body">
-        <h3>AVERT: Audiovisual Evidence for Restrained Target Highlighting</h3>
-        <p class="pub-authors"><strong>Faith Ogunwoye</strong> · Co-author</p>
-        <p class="pub-meta">Submitted to ACM/IEEE HRI 2027 Late-Breaking Reports · 2026</p>
-        <p>A study of audiovisual attention cues that can withhold a target highlight when alternative sound-source explanations remain plausible. Exploratory recordings examine the trade-off between cue availability and restraint.</p>
-
-
-      </div>
-    </article>
-
-    <article class="pub pub-text reveal" id="stridecast">
-      <div class="pub-body">
-        <h3>StrideCast: Forecasting Pedestrian Occupancy for Robot Navigation</h3>
-        <p class="pub-authors"><strong>Faith Ogunwoye</strong> · Co-author</p>
-        <p class="pub-meta">Submitted to ACM/IEEE HRI 2027 Late-Breaking Reports · 2026</p>
-        <p>A ROS 2/Nav2 framework that represents pedestrian forecasts as future LiDAR occupancy and footprint costmaps. The study compares lightweight forecasting methods using offline datasets and onboard replay.</p>
-
-
-      </div>
-    </article>
 
     <article class="pub reveal">
       <a class="pub-media fig" href="assets/img/smelldiffusion.jpg" target="_blank" rel="noopener"><img src="assets/img/smelldiffusion.jpg" alt="SmellDiffusion overview: language-guided gas source localization with an olfactory scene graph" loading="lazy"></a>
@@ -654,7 +591,7 @@
 <section id="cv" class="section">
   <h2 class="section-title reveal"><span class="section-num">06.</span> Curriculum Vitae</h2>
   <div class="cv-actions reveal">
-    <a class="btn btn-primary" href="assets/Faith_Ogunwoye_CV.pdf" target="_blank" rel="noopener">Download CV (PDF)</a>
+    <a class="btn btn-primary" href="assets/Faith_Ogunwoye_CV_Public.pdf" target="_blank" rel="noopener">Download CV (PDF)</a>
   </div>
   <div class="timeline">
     <div class="tl-item reveal">
@@ -664,8 +601,7 @@
         <p class="tl-meta">September 2025 to June 2027 (expected) · Robotics research · Supervisor: Prof. Dzmitry Tsetserukou</p>
         <p>Research in the Intelligent Space Robotics Laboratory on vision-language-action models,
            tactile manipulation and 3D perception: real-world dual-arm teleoperation data for
-           HapticVLA, the monocular branch of CloudDiffusion, first-author SmellDiffusion, controller
-           replay and UR3 experiments for JitterVLA, VR supervision and LiDAR perception. Awards: Skoltech Top Paper Award (HapticVLA, 2026) and
+           HapticVLA, the monocular branch of CloudDiffusion and first-author SmellDiffusion. Awards: Skoltech Top Paper Award (HapticVLA, 2026) and
            Skoltech Community Scholarship (2026).</p>
       </div>
     </div>
